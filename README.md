@@ -1,4 +1,6 @@
 # pipo TIMS
+[![FOSSA Status](https://app.fossa.com/api/projects/git%2Bgithub.com%2Fyusato8884%2FTozaiSimProTIMS.svg?type=shield)](https://app.fossa.com/projects/git%2Bgithub.com%2Fyusato8884%2FTozaiSimProTIMS?ref=badge_shield)
+
 
 Tozai Sim Pro と連携する、Android タブレット用の TIMS 端末アプリです。
 PCとは **USB MIDI** でつなぎます。IPアドレス・adb・ドライバ・Node.js は不要です。
@@ -97,3 +99,7 @@ npm run build      # → app/src/main/assets/web に出力
 MIT License (`LICENSE`)。Copyright (c) 2026 Yu Sato
 
 同梱しているサードパーティ製コンポーネント (React、Tailwind CSS、DotGothic16 フォント、Gradle Wrapper) のライセンスは `THIRD_PARTY_NOTICES.md` を参照してください。
+
+
+## License
+[![FOSSA Status](https://app.fossa.com/api/projects/git%2Bgithub.com%2Fyusato8884%2FTozaiSimProTIMS.svg?type=large)](https://app.fossa.com/projects/git%2Bgithub.com%2Fyusato8884%2FTozaiSimProTIMS?ref=badge_large)
